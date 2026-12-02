@@ -1,5 +1,9 @@
 # Stocks Race Bot
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/chanjume/stocks-race-repo/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/chanjume/stocks-race-repo/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 A bot for the make.fun `stocks-race-24h-20261202-0400` competition: it trades
 four tokenized US stocks/ETFs (NVDAX, QQQX, SPYX, TSLAX) on 1-minute
 on-chain bars, long only, starting from $1,000 USDC.
@@ -44,3 +48,7 @@ byte-identical copy of the kit SDK). Grade locally with the kit:
 ```sh
 cd <kit> && node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver process
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=2ms6gy71&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
